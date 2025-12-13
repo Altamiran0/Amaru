@@ -1,0 +1,15 @@
+BEGIN;
+
+CREATE SCHEMA authentication;
+
+CREATE TABLE authentication.users(
+	id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	first_name VARCHAR( 255 ) NOT NULL,
+	last_name VARCHAR( 255 ) NOT NULL,
+	email VARCHAR( 255 ) NOT NULL UNIQUE,
+	hash_password VARCHAR( 255 ) NOT NULL,
+	created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+	deleted_at TIMESTAMPTZ
+);
+
+COMMIT;

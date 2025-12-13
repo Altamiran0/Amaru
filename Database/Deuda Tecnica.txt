@@ -1,0 +1,5 @@
+1. En un futuro agregar un trigger para evitar que un alumno del curso A se meta en un grupo del curso B.
+
+2. Actualmente un profesor o alumno puede inscribirse en un curso en el que ya este. Controlarlo con Java o con un trigger.
+
+3. Agregar un indice unico para prohibir que un alumno, dentro de un curso, este en dos o mas grupos sin salir de los anteriores.
